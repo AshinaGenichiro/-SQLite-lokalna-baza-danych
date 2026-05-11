@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="zadaniaSql.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:zadaniaSql"
+    Title="zadaniaSql">
+    <TabBar>
+        
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+        <Tab Title="23.4">
+            <ShellContent
+                Title="23.4"
+                ContentTemplate="{DataTemplate local:NewPage1}"
+                Route="NewPage1">
+                
+            </ShellContent>
+        </Tab>
+    </TabBar>
+</Shell>
